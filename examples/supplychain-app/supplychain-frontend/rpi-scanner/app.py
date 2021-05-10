@@ -5,6 +5,8 @@ import json
 import requests
 import scanner
 
+import utils.transport
+import utils.session
 logging.basicConfig(filename='scanner.log', level=logging.INFO)
 logger = logging.getLogger(__name__)
 
