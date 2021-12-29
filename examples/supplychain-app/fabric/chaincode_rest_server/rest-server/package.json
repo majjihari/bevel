@@ -4,11 +4,11 @@
   "description": "Rest Server for Fabric Supply Chain App",
   "main": "dist/server.js",
   "scripts": {
-    "build-ts": "tsc",
+    "build-ts": "node init && tsc",
     "tslint": "tslint -c tslint.json -p tsconfig.json",
     "serve": "node -r ./bootstrap-server.js dist/server.js",
-    "build": "yarn run tslint && yarn run build-ts",
-    "start": "yarn run serve"
+    "build": "node init && yarn run tslint && yarn run build-ts",
+    "start": "node init && yarn run serve"
   },
   "engines": {
     "node": "^12.9.0"
