@@ -35,6 +35,6 @@
 # Ignore node_modules
 **/node_modules
 **/*.srl
-**/.vscode/
 # custom config templates
 *_custom.tpl
+config.bat
